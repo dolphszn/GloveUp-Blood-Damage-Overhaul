@@ -1,3 +1,5 @@
+buymeacoffee.com/dolphszn
+
 v1.6 – Real clothes staining, replay blood is back
 Latest
  v1.6
