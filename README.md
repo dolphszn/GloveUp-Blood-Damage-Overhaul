@@ -1,17 +1,18 @@
-# Glove Up! – Blood & Damage Overhaul (v1.9)
+# Glove Up! – Blood & Damage Overhaul (v1.9.2)
 
 Mods for **Glove Up!** (Steam, UE 5.5) that make fight damage build up and show over a fight: cuts, bleeding, bruising, painted blood on the body, clothes, gloves and canvas, plus a Bare Knuckle mode and a 12-round option.
 
-> Made for the Steam version of Glove Up! updated **November 28/29, 2026**.
+> Made for the Glove Up! **test branch** (Steam → Glove Up! → Properties → Betas → `test`), build of **December 13, 2026**.
+> On the regular branch use **v1.9**.
 > **No exe patch any more** – v1.5 and later are just files you copy into `~mods`.
 
-**[⬇ Download the latest release (v1.9)](https://github.com/dolphszn/GloveUp-Blood-Damage-Overhaul/releases/latest)** · Optional: the in-match **ReplayCam v1.2** add-on is attached to the same release.
-
 ## Two downloads – pick one
-- **GloveUp-BloodDamageOverhaul-v1.9-Modded.zip** – everything below **plus** the modded punching & movement (punch from guard, same-hand combos, feints, stick-flick Quick Step with its HUD row).
-- **GloveUp-BloodDamageOverhaul-v1.9-Vanilla.zip** – all the blood, cuts, bruising and Bare Knuckle mode, with the game's **normal** punching, movement and HUD.
+- **GloveUp-BloodDamageOverhaul-v1.9.2-Modded** – everything below **plus** the modded punching & movement (punch from guard, same-hand combos, body jab/straight, stick-flick Quick Step with its HUD row).
+- **GloveUp-BloodDamageOverhaul-v1.9.2-Vanilla** – all the blood, cuts, bruising and Bare Knuckle mode, with the game's **normal** punching, movement and HUD.
 
 Both install the same way. Don't mix files from the two.
+
+Optional: **GloveUp-ReplayCam-v1.3** (same release) adds a Replay button to the pause menu with a free camera for the last moments of the fight. It patches `GloveUp.exe` and only works with the December 13 test build.
 
 ## Features (both versions)
 
@@ -19,6 +20,7 @@ Both install the same way. Don't mix files from the two.
 - Where a punch lands picks the cut zone (brows, cheeks, centre). Each zone has several slightly different cut spots, so cuts look different every fight; a second cut in the same zone can happen but is rarer.
 - Cuts follow the HUD head colour: nothing while green, stage 1 at yellow, growing as it heads to red. Two rare late stages (5 and 6) bring bigger cuts and thicker blood trails.
 - Anime-style blood trails run from open cuts down the face; brow cuts sometimes run around the eye. Power hits smear the blood.
+- Drips move like real runners: a drip sits and swells into a bead, breaks loose in a short run, leaves a small bead behind where it stops and thins out as it goes. Runs down the neck and chest move the same stop-and-go way.
 - Hits on an open cut throw blood drops: fewer on small cuts, more on deep ones.
 
 **Painted blood**
@@ -36,7 +38,8 @@ Both install the same way. Don't mix files from the two.
 - Blood shows in saved fight replays again, without an exe patch: body, face and cut blood, clothes stains and the canvas blood build up over the replay as they did in the fight.
 - While fighters bleed, the mod saves small blood pictures to `GloveUp\Saved\ReplayBlood` (about one every 1¼ seconds, taking turns between both faces, bodies, clothes and the canvas). You can empty that folder any time – replays you already saved just lose their blood.
 - Glove and bare-knuckle wrap blood shows in replays too, and the canvas stains show in the knockout replay.
-- Replay blood is recorded and played back through the arena crowd's animation (this still works with the Crowd setting turned off).
+- Skipping and rewinding the replay updates the blood to match that moment: rewind to before the blood was spilled and it's gone, skip ahead and it's back. Clearing everything at the very start of the replay uses the game's sweat level, so it needs the game's Sweat option on.
+- Replay blood is recorded through the corner coaches and played back through the arena crowd's animation.
 
 **Bruising**
 - Bruises build around each cut zone (with a filled-in, puffier black eye) and on the ribs/stomach from body shots. Late bruises take on a purple tint. They stay for the whole fight.
@@ -45,26 +48,35 @@ Both install the same way. Don't mix files from the two.
 - At the end of the break the cuts are cleaned: running blood is wiped, cut marks and bruises stay. Cleaned cuts reopen after a few more hits.
 
 **Bare Knuckle mode**
-- **BARE KNUCKLE: OFF / ON** in the pre-match and Local Versus settings. Wrapped fists, easier cuts, heavier bleeding (blood flies from stage 1), bare-knuckle punch sounds.
+- **BARE KNUCKLE: OFF / ON** in the pre-match settings, and on the Local Versus page (see below). Wrapped fists, easier cuts, heavier bleeding (blood flies from stage 1), bare-knuckle punch sounds.
 - The wraps are one piece with the forearm and take blood like the skin: streaks run across the wrist, blood soaks into the cloth, and knuckle splotches build from punching cuts (the puncher's wraps get bloodier than the bleeder's).
 
 **Blood settings**
 - New rows in Settings → Gameplay: **Cut Chance**, **Blood Amount**, **BK Cut Chance** and **BK Blood Amount** (Never, Very Low, Low, Normal, Often, Very Often, Extreme), plus **Bruising** (how dark/puffy bruises and black eyes get) and **Bruise Chance** (how quickly they build). Normal is the mod's standard. Blood Amount *Never* also means no glove/wrap blood. The settings list scrolls when it doesn't fit.
 
 **Other**
-- 12-round option in Max Rounds and Local Versus settings.
+- 12-round option in Max Rounds (pre-match) and on the Local Versus page.
+- Mouthguard spit is the game's own spit again; a bleeding fighter's spit is mixed with blood, more of it the worse they bleed.
 - Shorts fix: no skin showing through the boxing shorts.
 
 ## Modded version only – punching & movement
 - Punch straight out of a held guard; the guard comes back up after.
 - Same-hand combos: jab → lead hook, lead body hook → lead head hook.
-- Feints: press block (RT) before a punch lands to pull it back. A feint costs much less stamina than a thrown punch, isn't counted as a missed or thrown punch, and barely adds to the punch-spam penalty. (Very late jab/straight feints can still flash the game's *Missed Attack* text.)
+- Body jab and body straight use the leaning-forward punch animations.
+- The mod's own feints are gone – the game now has its own (tap the same punch button again). The game's double jab, charged hooks, moving while punching and parry all work with the mod.
 - Quick Step: flick the left stick for a short step (side, back or forward) with a 1 s cooldown, shown as a **Step** row in the HUD (fades out between rounds).
+
+## Local Versus page
+The game's Local Versus page is now built into the game itself, so the mod adds a small **MOD SETTINGS** card at the top of the page:
+- **View / Back** (Share on PlayStation) or **F5** – Bare Knuckle on/off
+- **Right stick click (R3)** or **F6** – 12 rounds on/off (off = the Rounds you picked in Match Settings)
+
+Both are remembered until you change them.
 
 ## Install
 1. Close the game.
 2. Delete any previous version's files from `~mods` (also when switching between Modded and Vanilla).
-3. Copy everything in the zip's `~mods` folder into
+3. Copy everything in this download's `~mods` folder into
    `...\steamapps\common\GloveUp!\GloveUp\Content\Paks\~mods\` (create the folder if it isn't there).
 4. Start the game.
 
@@ -84,7 +96,24 @@ Delete the mod files from `~mods`.
 
 ## Notes
 - The face cut layer now shows even if the game's own *Bruising* option is turned off.
+- `Rounds12_P` still uses the older fight-setup (Matchup) screen so it can show the Bare Knuckle and 12-round rows; the game's new *Game Settings* button isn't on that screen while the mod is installed (it's on the Local Versus page and in the main menu).
 - A game update can break parts of the mod. `BoxerTweaks_P` replaces the boxer blueprint, `QSHud_P` the HUD, `Rounds12_P` the fight-setup screens and `BloodSettings_P` the Settings screen – if the game crashes after an update, remove those first.
+
+## Changes in v1.9.2
+- Updated for the **December 13, 2026 test branch** (the game's own feints, double jab, charged hooks and parry all work with both versions).
+- **Modded combat:** punch from guard, same-hand combos, body jab/straight and Quick Step carried over to the new boxer. The mod's own feints are gone (the game has its own).
+- **Blood drips** now run in stop-and-go surges with beads, like real runners, on the face and down the neck and chest.
+- **Saved replays:** canvas stains land where they actually fell (they were rotated before); skipping and rewinding update the blood, cuts and canvas to that moment, also while paused; the replay blood keeps up much better with the fight.
+- **Local Versus:** the game's new Match Settings window can't hold the mod's rows, so Bare Knuckle and 12 rounds are set from a MOD SETTINGS card on that page.
+- Mouthguard spit is the game's normal spit again, with some blood mixed in when the fighter is bleeding (`BloodSpit_P` is gone – delete it from `~mods`).
+- Works alongside the **SweetSweatUp** sweat mod (test-branch build).
+
+## Changes in v1.9.1
+- Updated for the **December 10, 2026** game update (the update broke v1.9: the old boxer file hid the game's new feints, double jab, charged hooks and parry).
+- The game's new combat features all work with both versions.
+- **Modded combat:** punch from guard, same-hand combos, body jab/straight and Quick Step carried over to the new boxer. The mod's feints are removed (the game has its own now).
+- **Local Versus:** the game's new Match Settings window can't hold the mod's rows, so Bare Knuckle and 12 rounds are set from a MOD SETTINGS card on that page.
+- Mouthguard spit is the game's normal spit again, with some blood mixed in when the fighter is bleeding (`BloodSpit_P` is gone – delete it from `~mods`).
 
 ## Changes in v1.9
 - **Gloves stain like the wraps:** soaked-in splats from flying blood, forearm blood running onto the cuff, a darker cloth look as they soak, glove wraps stain too, and the gloves landing on a bloody face collect the most.
